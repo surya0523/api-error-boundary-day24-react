@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  text-align: center;
+  padding: 40px;
+}
+
+.loading {
+  color: blue;
+}
+
+.user-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px auto;
+  max-width: 400px;
+  text-align: left;
+}
+
+.user-item {
+  background: #fff;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.error-fallback {
+  margin: 20px auto;
+  padding: 20px;
+  width: 350px;
+  background: #ffe6e6;
+  border: 1px solid red;
+  border-radius: 10px;
+}
+
+.error-fallback h2 {
+  color: red;
+}
